@@ -1,0 +1,11 @@
+ const About = () => {
+    return (
+      <div>
+        <h2>About This App</h2>
+        <p>This is a simple To-Do List 
+application built using React.</p>
+      </div>
+    );
+  };
+  
+  export default About;
